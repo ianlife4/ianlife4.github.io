@@ -1,9 +1,11 @@
 name: Update soybean data
 
 on:
-  schedule:
-    # 21:05 UTC = 台灣 05:05,CBOT 日盤結算後;同日可吃到 WASDE(16/17 UTC 發布)
-    - cron: '5 21 * * *'
+  # 2026-12-11 使用者決定停用黃豆儀表板:拿掉每日排程(連同緊俏警示 TG 一起停),
+  # 頁面保留最後一版資料。要復活就把下面這段加回來,或到 Actions 手動 Run workflow。
+  #   schedule:
+  #     # 21:05 UTC = 台灣 05:05,CBOT 日盤結算後;同日可吃到 WASDE(16/17 UTC 發布)
+  #     - cron: '5 21 * * *'
   workflow_dispatch:
 
 permissions:
